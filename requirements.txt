@@ -7,7 +7,4 @@ xgboost
 category-encoders
 joblib
 openpyxl
-jupyter
-
-
-           
+jupyter        
