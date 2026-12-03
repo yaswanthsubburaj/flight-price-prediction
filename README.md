@@ -75,10 +75,17 @@ The saved pipeline was successfully reloaded and tested using sample flight info
 
 ## Project Files
 
-- Jupyter Notebook: Complete project implementation.
-- Dataset: Flight fare dataset, subject to redistribution permission.
-- Model: Saved XGBoost pipeline.
-- Requirements: Python dependencies.
+## Project Structure
+
+flight-price-prediction/
+│
+├── models/
+│   └── flight_price_prediction_model.pkl
+│
+├── Flight Price Prediction.ipynb
+├── Flight_Fare.xlsx
+├── requirements.txt
+└── README.md
 
 ## Conclusion
 
