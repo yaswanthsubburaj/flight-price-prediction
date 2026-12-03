@@ -77,15 +77,19 @@ The saved pipeline was successfully reloaded and tested using sample flight info
 
 #### Project Structure
 
+## Project Structure
+
+```text
 flight-price-prediction/
 │
-| models/
-│    flight_price_prediction_model.pkl
+├── models/
+│   └── flight_price_prediction_model.pkl
 │
-| Flight Price Prediction.ipynb
-| Flight_Fare.xlsx
-| requirements.txt
-| README.md
+├── Flight Price Prediction.ipynb
+├── Flight_Fare.xlsx
+├── requirements.txt
+└── README.md
+```
 
 ## Conclusion
 
