@@ -88,6 +88,49 @@ flight-price-prediction/
 ├── requirements.txt
 └── README.md
 ```
+## How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yaswanthsubburaj/flight-price-prediction.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd flight-price-prediction
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+### 5. Run the Project
+
+Open `Flight Price Prediction.ipynb` and execute the notebook cells sequentially.
+
+## Loading the Saved Model
+
+The trained Machine Learning model is saved using Joblib.
+
+To load the model:
+
+```python
+import joblib
+
+model = joblib.load('models/flight_price_prediction_model.pkl')
+```
+
+The loaded model can be used to make predictions on new flight data.
 
 ## Conclusion
 
