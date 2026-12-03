@@ -80,7 +80,7 @@ The saved pipeline was successfully reloaded and tested using sample flight info
 flight-price-prediction/
 │
 | models/
-│   | flight_price_prediction_model.pkl
+│    flight_price_prediction_model.pkl
 │
 | Flight Price Prediction.ipynb
 | Flight_Fare.xlsx
