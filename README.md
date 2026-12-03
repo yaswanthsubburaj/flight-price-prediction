@@ -77,8 +77,6 @@ The saved pipeline was successfully reloaded and tested using sample flight info
 
 #### Project Structure
 
-## Project Structure
-
 ```text
 flight-price-prediction/
 │
